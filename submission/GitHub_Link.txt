@@ -1,0 +1,3 @@
+Project Name: CodeBuddy AI
+GitHub Repository:
+https://github.com/Chaitanya-456/AI-Learning-Buddy
